@@ -1,6 +1,6 @@
 We are using YOLOv3-tiny model to predict the state of the light. In order to accurately predict, we just need at least a decent amount of dataset.   
 
-## Please do it this activity for simulator and carla data separately.
+** Please do it this activity for simulator and carla data separately.**
 
 1) Collect the various images of traffic lights with different states.
 2) Resize all the images to 416x416(YOLOv3-tiny expected that size).
@@ -16,7 +16,7 @@ Yellow
 
 eg: https://drive.google.com/open?id=1ZCBC8TgEQ8iIhqEV5M198DHwSckXHbuY
 
-### If each one of us can create at least 50 annotated images for each state(at least 150 in total from each member), that will be a great start.
+**If each one of us can create at least 50 annotated images for each state(at least 150 in total from each member), that will be a great start.**
 
 
 
