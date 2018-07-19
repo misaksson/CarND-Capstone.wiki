@@ -2,8 +2,8 @@ We are using YOLOv3-tiny model to predict the state of the light. In order to ac
 
 ** Please do it this activity for simulator and carla data separately.**
 
-1) Collect the various images of traffic lights with different states.
-2) Resize all the images to 416x416(YOLOv3-tiny expected that size).
+1) Collect the various images of traffic lights with different states(**Probably,the images will be provided**).
+2) Resize all the images to 416x416(YOLOv3-tiny expected that size) if the image is not in that size.
 3) Clone the repo https://github.com/tzutalin/labelImg 
 4) Follow the instruction to install the dependent libraries.
 5) delete the content of the file(data/predefined_classes.txt) and add below classes(please do not change order):
