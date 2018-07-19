@@ -13,6 +13,7 @@ Green
 Yellow
 ```
 6) Once you run the tool, there is an option to select the YOLO mode. This is important and we expected have txt file for each image after the annotation.
+7) Try to fit the each traffic light in bounding box.Typically there will be three traffic light, so three bounding boxes. A sample image of data annotation is in the below link.
 
 eg: https://drive.google.com/open?id=1ZCBC8TgEQ8iIhqEV5M198DHwSckXHbuY
 
