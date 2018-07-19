@@ -10,7 +10,7 @@ Red
 Green
 Yellow
 ```
-6) Once you run the tool, there is an option to select the YOLO mode(This is important and we expected have txt file for each image after the annotation).
+6) Once you run the tool, there is an option to select the YOLO mode. This is important and we expected have txt file for each image after the annotation.
 
 
 
