@@ -35,6 +35,22 @@ Link: https://drive.google.com/open?id=1_X0wMVKAIhMrAMDMqY8vAQr7mLuAZNRG
 * Edit the file to change to point the annotated dataset
 * Run the file using python command will generate train.txt and test.txt
 
- 
+** Training **
+* Run below command to start the traing process
+``` 
+./darknet detector train cfg_traffic/traffic_light.data cfg_traffic/traffic_light.names cfg_traffic/traffic_light_yolov3_tiny.cfg weights/darknet53.conv.74 
+```
+* To test
 
+```
+./darknet detector test cfg_traffic/traffic_light.data cfg_traffic/traffic_light_yolov3_tiny.cfg backup/<saved weights> <test image>
+```
 
+***
+
+Please note YOLO v3 expected to have mimimum 20,000 iteration to have a good detection. It takes 5 hrs on AWS GPU(basic one).  
+
+Reference:
+
+1. https://pjreddie.com/darknet/yolo/
+2. https://medium.com/@manivannan_data/how-to-train-yolov2-to-detect-custom-objects-9010df784f36
