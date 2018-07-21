@@ -24,7 +24,7 @@ Link: https://drive.google.com/open?id=1xc2o8sVKy_gZjZcpZe1-ECIxadreuMsA
 
 * Download the darknet weights trained on imagenet from the below link and saved to above folder.
 ```
-Link: https://medium.com/r/?url=https%3A%2F%2Fpjreddie.com%2Fmedia%2Ffiles%2Fdarknet53.conv.74
+Link: https://pjreddie.com/media/files/darknet53.conv.74
 ```
 **Now we need to prepare the annotated dataset for the training**
 * Create a folder called 'data_traffic'
