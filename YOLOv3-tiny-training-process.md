@@ -51,7 +51,7 @@ Link: https://drive.google.com/open?id=1_X0wMVKAIhMrAMDMqY8vAQr7mLuAZNRG
 
 **Please note YOLO v3 expected to have mimimum 20,000 iteration to have a good detection. It takes 5 hrs on AWS GPU(basic one).**
 
-Once it's trained we need to convert the yolo weights to Keras h5 format. The file for the conversion will be added to the repo later
+Once it's trained we need to convert the yolo weights to Keras h5 format to use it in the project. The files for the conversion will be added to the repo later.
 
 Reference:
 
