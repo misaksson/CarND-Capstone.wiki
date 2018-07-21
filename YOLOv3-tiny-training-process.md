@@ -49,7 +49,7 @@ Link: https://drive.google.com/open?id=1_X0wMVKAIhMrAMDMqY8vAQr7mLuAZNRG
 
 ***
 
-**Please note YOLO v3 expected to have mimimum 20,000 iteration to have a good detection. It takes 5 hrs on AWS GPU(basic one).  **
+**Please note YOLO v3 expected to have mimimum 20,000 iteration to have a good detection. It takes 5 hrs on AWS GPU(basic one).**
 
 Reference:
 
