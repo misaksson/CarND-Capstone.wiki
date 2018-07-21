@@ -13,4 +13,11 @@ Make
 ```
 ./darknet
 ```
+* Create the foldere called 'cfg_traffic'
+
+* Get the content from the below link and store it in the above created folder.
+Link: https://drive.google.com/open?id=1xc2o8sVKy_gZjZcpZe1-ECIxadreuMsA 
+
+* 
+
 
