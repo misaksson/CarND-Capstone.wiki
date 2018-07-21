@@ -1,5 +1,5 @@
 **Get the pretrained model**
-* Clone darknet github rep0
+* Clone darknet github repo
 ```
 git clone https://github.com/AlexeyAB/darknet.git
 cd darknet
