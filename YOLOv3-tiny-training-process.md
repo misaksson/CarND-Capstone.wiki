@@ -8,8 +8,8 @@ cd darknet
 ```
 vi Makefile
 (Change the GPU and CUDANN from 0 to 1 and save it)
-Make
 ```
+* Run 'make' command
 * Once it's complete, you will be able to run the below command successfully
 ```
 ./darknet
