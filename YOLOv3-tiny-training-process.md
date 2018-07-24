@@ -39,7 +39,7 @@ Link: https://drive.google.com/open?id=1_X0wMVKAIhMrAMDMqY8vAQr7mLuAZNRG
 
 * Run below command to start the traing process
 ``` 
-./darknet detector train cfg_traffic/traffic_light.data cfg_traffic/traffic_light.names cfg_traffic/traffic_light_yolov3_tiny.cfg weights/darknet53.conv.74 
+./darknet detector train cfg_traffic/traffic_light.data cfg_traffic/traffic_light_yolov3_tiny.cfg weights/darknet53.conv.74 
 ```
 * To test
 
